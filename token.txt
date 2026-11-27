@@ -1,8 +1,1 @@
-Maintainer: Sarath
-$token = "squ_c4620d2262e22450d834a67fdc7c5a4df072fcdddd94"
-Aws Key = "AKIAIOSFODNN7EXAMPLE"
-
-Sample Aws token="XXXXXX"
-GitHub PAT: ghp_16C7e42F292c6912E7710c838347Ae178B4a
-AWS Access Key: AKIAIOSFODNN7EXAMPLE
-
+ghp_9kLpQ2xRtNv7cZbW4mFhYjD8sA1eUiXoT6wC
